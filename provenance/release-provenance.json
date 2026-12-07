@@ -1,0 +1,12 @@
+{
+  "schema_version": "zenos-seed-provenance-v1",
+  "release_id": "zenos-v0.1-clean-seed",
+  "source_commit_oid": "d5325bddc20da56d9cd40cf25cbfd9a1bd532ce7",
+  "refresh_base_commit_oid": "d43a0a63fdb536b673f7fe067cef1ae3078a85b4",
+  "manifest_sha256": "dcbeac86beaa737ab4b774371167f96d1b8d68e9fa8525660316f1e173ffe164",
+  "output_content_sha256": "852872393f06cba4a6d7fc4fdaf28572ce3d7600722d15a4fb53b0990574f377",
+  "history_posture": "clean single-commit snapshot; no source Git objects copied",
+  "license": "Apache-2.0",
+  "steward_rights_cleared": true,
+  "field_deployment_authorized": false
+}
